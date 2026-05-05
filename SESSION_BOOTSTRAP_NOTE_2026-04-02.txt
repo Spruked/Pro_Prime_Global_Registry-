@@ -1,0 +1,22 @@
+PRO PRIME GLOBAL REGISTRY - BOOTSTRAP NOTE
+Date: 2026-04-02 CDT
+
+Purpose:
+- This folder is a workspace anchor for the new Pro Prime Global Registry build track.
+- Start and maintain session continuity notes here for this project line.
+
+Next-session startup checklist:
+1) Create a new session note file in this folder.
+2) Capture target architecture/layout from Green Ribbon VS Code session.
+3) Record scope boundaries:
+   - Desktop Orb Dock Station = desktop-only telemetry.
+   - R:\orb_mesh substrate = separate dashboard.
+4) Track file-level changes + rationale + restart implications each session.
+
+Suggested note filename pattern:
+- SESSION_NOTE_YYYY-MM-DD_HHMM_CDT.md
+
+Carry-forward from latest session:
+- Dock Station was rewired toward desktop runtime telemetry.
+- Presence defaults were enabled in Orb env launch paths.
+- Substrate dashboard remains pending and should be built as a separate surface.
